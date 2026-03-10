@@ -10,17 +10,22 @@ function solicitarServicio() {
 
 function registrar() {
 
-    let nombre = document.getElementById("nombre").value
-    let correo = document.getElementById("correo").value
+    let nombre = document.getElementById("nombre").value;
+    let correo = document.getElementById("correo").value;
+  
+
+    let regexNombre = /^[A-Za-zÑñ\s]{3,30}$/; //permite letras, ñ y espacios entre 3 y 30 caracteres
 
     let regex = /@/
 
-    if (nombre == "") {
-        alert("Nombre obligatorio")
+
+   if(!regexNombre.test(nombre)){ //El texto que escribió el usuario cumple el patrón
+        alert("mensaje error.Nombre inválido. Debe tener solo letras y mínimo 3 caracteres.");
+    
     }
 
     if (regex.test = correo) {
-        alert("Correo válido")
+        alert("Correo válido");
     }
 
 }
